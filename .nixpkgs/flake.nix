@@ -1,6 +1,6 @@
 {
   inputs.flake-utils.url = "github:numtide/flake-utils";
-  inputs.nixpkgs.url = "nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "nixpkgs/nixos-26.11";
   inputs.nixpkgsMaster.url = "nixpkgs/master";
   inputs.nixpkgsUnstable.url = "nixpkgs/nixos-unstable";
 
