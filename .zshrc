@@ -5,6 +5,7 @@ fpath=("$MY_HOME_PROFILE/share/zsh/site-functions" $fpath)
 # oh-my-zsh
 DISABLE_AUTO_UPDATE="true"
 plugins=(git ssh-agent)
+zstyle :omz:plugins:ssh-agent identities id_mldsa44_ed25519
 ZSH=$MY_HOME_PROFILE/share/oh-my-zsh source $MY_HOME_PROFILE/share/oh-my-zsh/oh-my-zsh.sh
 
 # starship

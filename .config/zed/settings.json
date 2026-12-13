@@ -35,11 +35,12 @@
   "tab_size": 2,
   "inline_code_actions": true,
   "gutter": {
+    "bookmarks": false,
     "min_line_number_digits": 1,
     "line_numbers": true,
     "folds": false,
-    "breakpoints": true,
-    "runnables": true,
+    "breakpoints": false,
+    "runnables": false,
   },
   "load_direnv": "shell_hook",
   "ssh_connections": [
