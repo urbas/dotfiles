@@ -4,9 +4,13 @@ fpath=("$MY_HOME_PROFILE/share/zsh/site-functions" $fpath)
 
 # oh-my-zsh
 DISABLE_AUTO_UPDATE="true"
-plugins=(git ssh-agent)
-zstyle :omz:plugins:ssh-agent identities id_mldsa44_ed25519
+plugins=(git)
 ZSH=$MY_HOME_PROFILE/share/oh-my-zsh source $MY_HOME_PROFILE/share/oh-my-zsh/oh-my-zsh.sh
+
+# ssh-agent (gcr)
+if [[ -z "$SSH_AUTH_SOCK" && -S "$XDG_RUNTIME_DIR/gcr/ssh" ]]; then
+  export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
+fi
 
 # starship
 eval "$(starship init zsh)"
